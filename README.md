@@ -1,11 +1,4 @@
 # Mini Agentic System Administration Assistant
-
-**Course:** System and Network Administration (SNA)  
-**Programme:** BS Information Technology  
-**Student:** Jam Sabir  
-**Roll No:** BSIT-2K23-64  
-**Instructor:** Dr. Bilal Sheikh
-
 ## Project overview
 
 This is a small, rule-based agentic system administration demonstration built with Python and Flask. It accepts a user request, chooses one of two approved tools, displays the result, and stores the request/tool/result in PostgreSQL.
